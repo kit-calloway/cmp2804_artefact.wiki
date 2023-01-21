@@ -5,5 +5,5 @@ The player character manager is a component that is attached to the player game 
 
 # Documentation
 ## Fields
-### `private IMovement _movement`
-Cache for the `IMovement` object attached to this game object.
+### `private ICharacterMovement _characterMovement`
+Cache for the `ICharacterMovement` object attached to this game object.
